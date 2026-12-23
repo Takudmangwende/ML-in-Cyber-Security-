@@ -88,7 +88,7 @@ SHAP can support research and practical applications in:
 - Explore how explainability can improve security analyst decision-making.
 
 ## 10.  How to run
-1. Open shap_cybersecurity.ipynb in Google Colab (rename to match your notebook file).
+1. Open SHAP.ipynb in Google Colab (rename to match your notebook file).
 2. Run all cells. The notebook installs SHAP, generates the data, trains the model and creates the plots.
 
 ## 11. Learning Outcome
