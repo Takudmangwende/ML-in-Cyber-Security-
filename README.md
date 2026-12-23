@@ -86,10 +86,15 @@ SHAP can support research and practical applications in:
 - Evaluate different machine learning algorithms.
 - Investigate the use of Explainable AI in Security Operations Centres (SOCs).
 - Explore how explainability can improve security analyst decision-making.
-## 10. Learning Outcome
+
+## 10.  How to run
+1. Open shap_cybersecurity.ipynb in Google Colab (rename to match your notebook file).
+2. Run all cells. The notebook installs SHAP, generates the data, trains the model and creates the plots.
+
+## 11. Learning Outcome
 This project provides practical experience with Explainable AI and demonstrates how SHAP can make machine learning predictions more interpretable in cybersecurity applications.
 
-## 11. **Disclaimer**
+## 12. **Disclaimer**
 This project is developed for educational and research purposes. It does not constitute a production-ready intrusion detection system.
 
 ## **Author**
